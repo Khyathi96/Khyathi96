@@ -1,16 +1,43 @@
-## Hi there 👋
+# Gadde Khyathi Sri
 
-<!--
-**Khyathi96/Khyathi96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Software Integration Engineer | Automotive ADAS | AI Automation
 
-Here are some ideas to get you started:
+5+ years of experience in software build, release 
+and integration management in the Automotive ADAS 
+domain. Recently expanded into Generative AI and 
+intelligent automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ ---
+
+## Featured Project
+
+### InsightLoop ADAS
+AI-powered build intelligence system that automates 
+ADAS build log analysis and delivers weekly 
+management briefs automatically.
+
+Built using n8n, Pinecone RAG, Supabase, Grafana and LLMs.
+
+[View Project](https://github.com/Khyathi96/InsightLoop-ADAS)
+
+---
+
+## Skills
+
+**Domain:** Automotive ADAS, ISO 26262, MISRA-C++
+
+**AI and Automation:** n8n, Pinecone, Cohere, 
+Supabase, Grafana, RAG, Prompt Engineering, 
+Generative AI
+
+**Core:** Software Integration, Build and Release 
+Management, CI/CD Automation, Jenkins, 
+GitHub Actions
+
+**Languages:** C, Python, JavaScript
+
+---
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/khyathisri-gadde-7b671b135/)
