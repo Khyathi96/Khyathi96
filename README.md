@@ -24,17 +24,17 @@ Built using n8n, Pinecone RAG, Supabase, Grafana and LLMs.
 
 ## Skills
 
-**Domain:** Automotive ADAS, ISO 26262, MISRA-C++
+**Domain:** Automotive ADAS, ISO 26262, CAN, UDS
 
 **AI and Automation:** n8n, Pinecone, Cohere, 
-Supabase, Grafana, RAG, Prompt Engineering, 
+Supabase, Grafana, RAG, Prompt Engineering, Make, Airtable
 Generative AI
 
 **Core:** Software Integration, Build and Release 
 Management, CI/CD Automation, Jenkins, 
 GitHub Actions
 
-**Languages:** C, Python, JavaScript
+**Languages:** C, Python
 
 ---
 
