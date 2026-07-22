@@ -1,6 +1,6 @@
 # Gadde Khyathi Sri
 
-## Software Integration Engineer | Automotive ADAS | AI Automation
+## Embedded DevOps Engineer | Automotive ADAS | AI Automation
 
 5+ years of experience in software build, release 
 and integration management in the Automotive ADAS 
