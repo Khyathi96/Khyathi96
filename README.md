@@ -65,14 +65,6 @@ Generative AI
 
 ---
 
-## GitHub Activity
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Khyathi96&show_icons=true&theme=default](https://github-readme-stats.vercel.app/api?username=Khyathi96\&show_icons=true\&theme=default)" alt="GitHub Stats" /> \</p>
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Khyathi96&layout=compact&theme=default](https://github-readme-stats.vercel.app/api/top-langs/?username=Khyathi96\&layout=compact\&theme=default)" alt="Top Languages" /> \</p>
-
----
-
 ## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/khyathisri-gadde-7b671b135/)
