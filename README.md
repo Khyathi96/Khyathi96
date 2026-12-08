@@ -1,17 +1,21 @@
 # Gadde Khyathi Sri
 
-## Embedded DevOps Engineer | Automotive ADAS | AI Automation
+## Embedded DevOps Engineer | Build & Release | AI Automation
 
-5+ years of experience in embedded software build, release, and
-integration management within the Automotive ADAS domain, with
-hands-on work across CI/CD pipelines, firmware workflows, and DevOps
-automation. Recently expanded into Generative AI to build smarter,
-more autonomous engineering workflows.
+Embedded DevOps Engineer with 5+ years of experience in automotive ADAS, specializing in software integration, build and release management, and CI/CD automation. Currently expanding my expertise in DevOps, cloud technologies, and AI-powered engineering automation through hands-on projects.
 
  ---
 
 
 ## Featured Projects
+
+### RootIQ – AI-Powered Root Cause Analysis Copilot
+
+An AI-powered incident investigation system designed to help engineers identify potential root causes through three competing hypotheses, evidence-based reasoning, confidence-based ranking, and remediation recommendations.
+
+Built using n8n, Gemini API, Supabase, and React. Includes structured output validation, evidence auditing, and human-in-the-loop review to improve the reliability and transparency of AI-assisted investigations.
+
+[View Project](https://github.com/Khyathi96/Root-IQ)
 
 ### Shift-Left Firmware Security Pipeline
 
@@ -44,7 +48,7 @@ Built using n8n, Pinecone RAG, Supabase, Grafana and LLMs.
 **Domain:** Automotive ADAS, Embedded Systems, ISO 26262, CAN, UDS,
 Firmware Security
 
-**Core DevOps & CI/CD:** Software Integration, Build and Release 
+**DevOps & CI/CD:** Software Integration, Build and Release 
 Management, CI/CD Automation, Jenkins, 
 GitHub Actions
 
@@ -52,7 +56,20 @@ GitHub Actions
 Supabase, Grafana, RAG, Prompt Engineering, Gemini LLM, Make, Airtable, 
 Generative AI
 
-**Languages:** C, Python
+**Programming & Scripting:** C, Python
+
+## Currently Learning
+
+- Docker and Kubernetes
+- Terraform and Cloud Technologies
+
+---
+
+## GitHub Activity
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Khyathi96&show_icons=true&theme=default](https://github-readme-stats.vercel.app/api?username=Khyathi96\&show_icons=true\&theme=default)" alt="GitHub Stats" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Khyathi96&layout=compact&theme=default](https://github-readme-stats.vercel.app/api/top-langs/?username=Khyathi96\&layout=compact\&theme=default)" alt="Top Languages" /> \</p>
 
 ---
 
